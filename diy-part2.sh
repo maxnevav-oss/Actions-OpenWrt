@@ -18,3 +18,5 @@
 
 # Modify hostname
 #sed -i 's/OpenWrt/P3TERX-Router/g' package/base-files/files/bin/config_generate
+sed -i 's/reg = <0x580000 0x7a80000>;/reg = <0x580000 0xfa80000>;/g' target/linux/mediatek/dts/mt7981b-xiaomi-mi-router-ax3000t-ubootmod.dts
+sed -i 's/reg = <0x580000 0x7a80000>;/reg = <0x580000 0xfa80000>;/g' target/linux/mediatek/dts/mt7981b-cudy-wbr3000uax-v1.dts
